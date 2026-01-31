@@ -329,7 +329,7 @@ export const EditorInterface: React.FC = () => {
 
       {/* Resizable Handle */}
       <div
-        className="h-1 bg-border hover:bg-primary/50 cursor-row-resize transition-colors z-10 relative group"
+        className="h-0.5 bg-border hover:bg-primary/50 cursor-row-resize transition-colors z-10 relative group"
         onMouseDown={handleMouseDown}
       >
         <div className="absolute inset-x-0 -top-1 -bottom-1 bg-transparent" />

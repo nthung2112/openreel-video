@@ -750,7 +750,7 @@ export const Toolbar: React.FC = () => {
   ];
 
   return (
-    <div className="h-16 border-b border-border flex items-center px-6 justify-between bg-background shrink-0 z-30 relative">
+    <div className="h-12 border-b border-border flex items-center px-6 justify-between bg-background shrink-0 z-30 relative">
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 group">
@@ -841,7 +841,7 @@ export const Toolbar: React.FC = () => {
         />
         <button
           onClick={handleSearch}
-          className={`relative w-full bg-background-secondary border rounded-xl h-10 flex items-center px-4 gap-3 transition-all text-left shadow-inner ${
+          className={`relative w-full bg-background-secondary border rounded-xl h-8 flex items-center px-4 gap-3 transition-all text-left shadow-inner ${
             hasSelectedClip
               ? "border-primary/50 ring-1 ring-primary/30"
               : "border-border group-hover:border-primary/50"
@@ -1027,11 +1027,11 @@ export const Toolbar: React.FC = () => {
             <DropdownMenu open={isExportOpen} onOpenChange={setIsExportOpen}>
               <DropdownMenuTrigger asChild>
                 <button
-                  className={`h-10 px-4 bg-primary hover:bg-primary-hover active:bg-primary-active text-white font-bold rounded-lg flex items-center gap-2 transition-all shadow-[0_0_20px_rgba(34,197,94,0.3)] hover:shadow-[0_0_30px_rgba(34,197,94,0.5)] transform hover:-translate-y-0.5 ${
+                  className={`p-2 bg-primary hover:bg-primary-hover active:bg-primary-active text-primary-foreground font-semibold rounded-lg flex items-center gap-2 transition-all shadow-[0_0_20px_rgba(34,197,94,0.3)] hover:shadow-[0_0_30px_rgba(34,197,94,0.5)] transform hover:-translate-y-0.5 ${
                     isExportOpen ? "translate-y-0 shadow-none" : ""
                   }`}
                 >
-                  <span className="text-sm tracking-wider">EXPORT</span>
+                  <span className="text-xs tracking-wider">EXPORT</span>
                   <ChevronDown
                     size={14}
                     className={`transition-transform duration-200 ${

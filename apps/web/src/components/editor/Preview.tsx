@@ -4638,7 +4638,7 @@ export const Preview: React.FC = () => {
       {/* Video Area */}
       <div
         className={`flex-1 relative flex items-center justify-center bg-background-secondary/30 transition-all duration-300 ${
-          isMaximized || isFullscreen ? "p-0" : "p-4"
+          isMaximized || isFullscreen ? "p-0" : "p-2"
         }`}
         onMouseMove={interactionMode !== "none" ? handleMouseMove : undefined}
         onMouseUp={handleMouseUp}

@@ -48,7 +48,7 @@
     "node": ">=18.0.0",
     "pnpm": ">=8.0.0"
   },
-  "packageManager": "pnpm@9.0.0",
+  "workspaces": ["packages/*", "apps/*"],
   "dependencies": {
     "@ffmpeg/core": "0.12.6",
     "@ffmpeg/core-mt": "0.12.6",
